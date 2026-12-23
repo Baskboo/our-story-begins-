@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story Begins ♡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 15%,#51405f 0,#211b35 42%,#100f20 100%);color:#fff0f5;font-family:Georgia,serif;text-align:center;overflow-x:hidden}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#e9c5ff 1px,transparent 1.5px);background-size:67px 67px,103px 103px;background-position:0 0,30px 40px;opacity:.55;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{to{opacity:.95}}
+main{position:relative;width:min(92%,560px);margin:auto;padding:78px 18px 55px}
+.moon{font-size:54px;margin-bottom:22px}
+.date{color:#e9b8d1;letter-spacing:5px;font:12px Arial,sans-serif}
+h1{font-size:clamp(38px,10vw,60px);letter-spacing:3px;font-weight:normal;line-height:1.15;margin:20px 0}
+.subtitle{color:#ddc9d9;line-height:1.9;margin:24px 0 35px;font-style:italic}
+button{background:#d99bb9;border:0;border-radius:30px;padding:15px 28px;color:#24152b;cursor:pointer;font:15px Georgia,serif}
+button:hover{background:#f1c4d9}
+.letter{display:none;margin-top:30px;padding:25px 22px;background:#ffffff12;border:1px solid #ffffff35;border-radius:18px;text-align:left;line-height:1.9;color:#f5dce9}
+.letter h2{text-align:center;font-weight:normal;color:#f2bdd5}
+.heart{text-align:center;color:#ef9cbd;font-size:26px}
+footer{margin-top:55px;font:11px Arial,sans-serif;color:#c4a5bd;letter-spacing:2px}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main>
+<div class="moon">🌙</div>
+<div class="date">SEPTEMBER 13</div>
+<h1>Our Story<br>Begins</h1>
+<p class="subtitle">Every beautiful story has a beginning.<br>And this is where ours started.</p>
+<button onclick="document.getElementById('letter').style.display=document.getElementById('letter').style.display==='block'?'none':'block'">Open My Letter ♡</button>
+<section class="letter" id="letter">
+<h2>To My Favorite Person ♡</h2>
+<p>Dear Luna,</p>
+<p>I still remember September 13 — the beginning of our little story. I didn't know where it would lead, but I'm grateful that we got to know each other.</p>
+<p>Thank you for every conversation, every laugh, and every little moment we've shared. Even ordinary days feel more special because you're part of them.</p>
+<p>We may not know what every next chapter will look like, but I hope we keep meeting it with patience, honesty, and care.</p>
+<p>Here's to our memories, our little moments, and all the chapters we have yet to write.</p>
+<p>With love,</p><p class="heart">♡</p>
+</section>
+<footer>A LITTLE STORY ABOUT YOU AND ME</footer>
+</main>
+</body>
+</html>
